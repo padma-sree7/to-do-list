@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+::-webkit-scrollbar { display: none; }
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #040423;
+}
+
+.container {
+  background: linear-gradient(aqua, pink);
+  padding: 20px;
+  border-radius: 20px;
+  width: 90%;
+  max-width: 600px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.input-section {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.input {
+  flex: 1;
+  padding: 0 1rem;
+  font-size: 1.1rem;
+  border: 2px solid black;
+  border-radius: 8px;
+  height: 3rem;
+}
+
+.todos-filter,
+.filters {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 10px 0;
+}
+
+.todos-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 300px;
+  overflow-y: auto;
+  padding-right: 5px;
+}
+
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: wheat;
+  padding: 10px;
+  border-radius: 12px;
+}
+
+.todo-item p {
+  font-size: 1.2rem;
+}
+
+.todo-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.btn {
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+.btn:hover {
+  background: #6c6d6e;
+  color: white;
+}
+
+.btn-add {
+  background: green;
+  color: white;
+}
+.btn-add:hover {
+  background: white;
+  color: gold;
+}
+
+.btn-success {
+  background: seagreen;
+  color: white;
+}
+.btn-error {
+  background: tomato;
+  color: white;
+}
+.btn-success:hover {
+  background: white;
+  color: seagreen;
+}
+.btn-error:hover {
+  background: white;
+  color: tomato;
+}
+
+.line {
+  text-decoration: line-through;
+}
+
+.dropdown {
+  position: relative;
+}
+.dropbtn {
+  background: green;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+}
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background: #fff;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+.dropdown-content a {
+  display: block;
+  padding: 10px;
+  text-decoration: none;
+  color: black;
+}
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+.dropdown:hover .dropbtn {
+  background: white;
+  color: green;
+}
+
+@media (max-width: 530px) {
+  .container {
+    width: 95%;
+  }
+}
